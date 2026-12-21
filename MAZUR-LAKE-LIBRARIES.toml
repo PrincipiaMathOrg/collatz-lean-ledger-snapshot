@@ -1,0 +1,7 @@
+[[lean_lib]]
+name = "FormalConjectures"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Erdos1135"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
